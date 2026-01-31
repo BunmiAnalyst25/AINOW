@@ -15,6 +15,7 @@ __Primary Tool__:  Python(Jupyter Notebook for Data Cleaning, Analysing and repo
     - Data engineering
 
 ## Modeling
+### Feature Engineering
 #### Three models were implemented and evaluated which are:
       - Logistic REgression
       - Random Forest
